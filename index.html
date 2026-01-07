@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guess the movie game</title>
+  <style>
+
+  </style>
+</head>
+<body>
+  <h1>Guess the movie!!</h1>
+  
+
+  <script>
+    const movie = "DDLJ";
+    let guess = prompt("Guess the movie: ");
+    while(guess!=="quit" || guess === movie) {
+      console.log("Oops!! wrong guess. Guess again!!");
+      guess = prompt("Guess the movie: ");
+    }
+    if(guess===movie) console.log("Yay!! you guessed it");
+    console.log("Play again soon!!");
+  </script>
+</body>
+</html>
